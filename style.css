@@ -1,0 +1,165 @@
+
+/* LOGIN AND SIGNUP PAGES */
+
+.auth-section {
+  min-height: 750px;
+  padding: 55px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #f5f3ff, #eef0ff);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+  background: #fff;
+  padding: 38px;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(40, 40, 80, 0.10);
+}
+
+.signup-card {
+  max-width: 500px;
+}
+
+.auth-logo {
+  text-align: center;
+  font-size: 29px;
+  font-weight: 800;
+  color: #25264d;
+  margin-bottom: 22px;
+}
+
+.auth-logo span {
+  color: #7065dc;
+}
+
+.auth-card h2 {
+  text-align: center;
+  font-size: 27px;
+  color: #252545;
+  margin-bottom: 10px;
+}
+
+.auth-subtitle {
+  text-align: center;
+  color: #858599;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-card label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #353550;
+  margin: 14px 0 8px;
+}
+
+.auth-card input,
+.auth-card textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dedee9;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+  background: #fff;
+}
+
+.auth-card textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+.auth-card input:focus,
+.auth-card textarea:focus {
+  border-color: #7065dc;
+  box-shadow: 0 0 0 3px rgba(112, 101, 220, 0.10);
+}
+
+.password-field {
+  display: flex;
+  align-items: center;
+  border: 1px solid #dedee9;
+  border-radius: 7px;
+  padding-right: 10px;
+}
+
+.password-field:focus-within {
+  border-color: #7065dc;
+}
+
+.password-field input {
+  border: none;
+  box-shadow: none !important;
+}
+
+.password-field button {
+  background: transparent;
+  color: #7065dc;
+  padding: 8px;
+}
+
+.auth-submit {
+  width: 100%;
+  padding: 14px;
+  margin-top: 25px;
+  background: #7065dc;
+  color: white;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.auth-submit:hover,
+.signup-btn:hover {
+  background: #5549c4;
+}
+
+.auth-switch {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  margin-top: 24px;
+}
+
+.auth-switch button {
+  background: transparent;
+  color: #7065dc;
+  font-weight: 700;
+  margin-left: 6px;
+}
+
+.back-home {
+  display: block;
+  margin: 22px auto 0;
+  background: transparent;
+  color: #555;
+  font-size: 13px;
+}
+
+.form-message {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 7px;
+  background: #f0efff;
+  color: #5549c4;
+  font-size: 13px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .auth-card {
+    padding: 25px 20px;
+  }
+
+  .auth-section {
+    padding: 30px 15px;
+  }
+}
